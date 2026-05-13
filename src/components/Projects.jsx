@@ -16,10 +16,10 @@ function Projects() {
 
         <div className="project-card">
 
-          <img
-            src="/project1.jpg"
-            alt=""
-          />
+      <img
+        src={`${import.meta.env.BASE_URL}project1.jpg`}
+        alt=""
+      />
 
           <div className="project-info">
 
@@ -43,10 +43,10 @@ function Projects() {
 
         <div className="project-card">
 
-          <img
-            src="/project3.jpg"
-            alt=""
-          />
+        <img
+          src={`${import.meta.env.BASE_URL}project3.jpg`}
+          alt=""
+        />
 
           <div className="project-info">
 
@@ -69,10 +69,10 @@ function Projects() {
 
         <div className="project-card">
 
-          <img
-            src="/project2.jpg"
-            alt=""
-          />
+        <img
+          src={`${import.meta.env.BASE_URL}project2.jpg`}
+          alt=""
+        />
 
           <div className="project-info">
 

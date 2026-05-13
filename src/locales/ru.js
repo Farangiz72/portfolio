@@ -6,7 +6,7 @@ export const ru = {
 
   hello: "Привет! Я",
 
-  profession: "Frontend разработчик React",
+  profession: "Frontend разработчик",
 
   description:
     "Я создаю современные и удобные веб-приложения с использованием React, JavaScript и других технологий.",

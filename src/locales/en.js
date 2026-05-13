@@ -6,7 +6,7 @@ export const en = {
 
   hello: "Hello! I am",
 
-  profession: "Frontend React Developer",
+  profession: "Frontend Developer",
 
   description:
     "I create modern and user-friendly web applications using React, JavaScript and other technologies.",

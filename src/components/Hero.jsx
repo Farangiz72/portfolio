@@ -4,11 +4,11 @@ function Hero({ t }) {
 
       <div className="hero-left">
 
-        <img
-          src="/myphoto.jpg"
-          alt=""
-          className="hero-img"
-        />
+    <img
+      src={`${import.meta.env.BASE_URL}myphoto.jpg`}
+      alt=""
+      className="hero-img"
+    />
 
       </div>
 
