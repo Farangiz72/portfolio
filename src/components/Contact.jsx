@@ -6,43 +6,56 @@ import {
 
 function Contact() {
   return (
-    <section
-      id="contact"
-      className="contact"
+<section
+  id="contact"
+  className="contact"
+>
+  <h2>Контакты</h2>
+
+  <div className="contact-grid">
+
+    <a
+      href="mailto:samariddinovafarangiz7@gmail.com"
+      className="contact-card"
     >
-      <h2>Контакты</h2>
+      <FaEnvelope />
 
-      <div className="contact-grid">
-
-        <div className="contact-card">
-          <FaEnvelope />
-
-          <div>
-            <h4>Email</h4>
-            <p>samariddinovafarangiz7@gmail.com</p>
-          </div>
-        </div>
-
-        <div className="contact-card">
-          <FaTelegram />
-
-          <div>
-            <h4>Telegram</h4>
-            <p>@sgizaa</p>
-          </div>
-        </div>
-
-        <div className="contact-card">
-          <FaGithub />
-
-          <div>
-            <h4>GitHub</h4>
-            <p>github.com/Farangiz72</p>
-          </div>
-        </div>
-
+      <div>
+        <h4>Email</h4>
+        <p>samariddinovafarangiz7@gmail.com</p>
       </div>
-    </section>
+    </a>
+
+    <a
+      href="https://t.me/sgizaa"
+      target="_blank"
+      rel="noreferrer"
+      className="contact-card"
+    >
+      <FaTelegram />
+
+      <div>
+        <h4>Telegram</h4>
+        <p>@sgizaa</p>
+      </div>
+    </a>
+
+    <a
+      href="https://github.com/Farangiz72"
+      target="_blank"
+      rel="noreferrer"
+      className="contact-card"
+    >
+      <FaGithub />
+
+      <div>
+        <h4>GitHub</h4>
+        <p>github.com/Farangiz72</p>
+      </div>
+    </a>
+
+  </div>
+</section>
   );
 }
 

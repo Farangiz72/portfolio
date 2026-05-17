@@ -14,7 +14,12 @@ function Projects() {
 
       <div className="project-grid">
 
-        <div className="project-card">
+        <a
+          href="https://farangiz72.github.io/Fashion/"
+          target="_blank"
+          rel="noreferrer"
+          className="project-card"
+        >
 
       <img
         src={`${import.meta.env.BASE_URL}project1.jpg`}
@@ -25,23 +30,16 @@ function Projects() {
 
             <h3>Интернет магазин</h3>
 
-            <span>
-              React + API
-            </span>
-
-            <p>
-              Интернет-магазин с корзиной,
-              фильтрацией и оплатой.
-              Интеграция с внешним API.
-            </p>
-
-
-
           </div>
 
-        </div>
+        </a>
 
-        <div className="project-card">
+        <a
+          href="https://farangiz72.github.io/porsche1/"
+          target="_blank"
+          rel="noreferrer"
+          className="project-card"
+        >
 
         <img
           src={`${import.meta.env.BASE_URL}project3.jpg`}
@@ -50,24 +48,18 @@ function Projects() {
 
           <div className="project-info">
 
-            <h3>Интернет магазин</h3>
-
-            <span>
-              JavaScript + HTML + CSS
-            </span>
-
-            <p>
-              Интернет магазин. 
-              Продажа компьютеров различной конфигурации с удобным поиском и фильтрацией по параметрам. 
-            </p>
-
-
+            <h3>Porsche car</h3>
 
           </div>
 
-        </div>
+        </a>
 
-        <div className="project-card">
+        <a
+          href="https://farangiz72.github.io/Clock/"
+          target="_blank"
+          rel="noreferrer"
+          className="project-card"
+        >
 
         <img
           src={`${import.meta.env.BASE_URL}project2.jpg`}
@@ -76,21 +68,80 @@ function Projects() {
 
           <div className="project-info">
 
-            <h3>Интернет магазин</h3>
+            <h3>Часы</h3>
 
-            <span>
-              HTML+CSS
-            </span>
-
-            <p>
-              Интернет магазин машин. Продажа новых автомобилей различных марок с удобным каталогом и фильтрацией по производителям. 
-            </p>
 
 
 
           </div>
 
-        </div>
+        </a>
+
+        <a
+          href="https://farangiz72.github.io/parfum1/"
+          target="_blank"
+          rel="noreferrer"
+          className="project-card"
+        >
+
+        <img
+          src={`${import.meta.env.BASE_URL}project4.jpg`}
+          alt=""
+        />
+
+          <div className="project-info">
+
+            <h3>Парфюм</h3>
+
+          </div>
+
+        </a>
+
+        <a
+          href="https://farangiz72.github.io/Clothing/"
+          target="_blank"
+          rel="noreferrer"
+          className="project-card"
+        >
+
+        <img
+          src={`${import.meta.env.BASE_URL}project5.jpg`}
+          alt=""
+        />
+
+          <div className="project-info">
+
+            <h3>Одежда</h3>
+
+
+
+
+          </div>
+
+        </a>
+
+        <a
+          href="https://farangiz72.github.io/News-App/"
+          target="_blank"
+          rel="noreferrer"
+          className="project-card"
+        >
+
+        <img
+          src={`${import.meta.env.BASE_URL}project6.jpg`}
+          alt=""
+        />
+
+          <div className="project-info">
+
+            <h3>Новости</h3>
+
+
+
+
+          </div>
+
+        </a>
 
       </div>
     </section>
